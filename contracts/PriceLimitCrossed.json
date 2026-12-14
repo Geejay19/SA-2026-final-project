@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PriceLimitCrossed",
+  "type": "object",
+  "required": ["header", "limitId", "direction", "limit", "price", "periodStart"],
+  "properties": {
+    "header": { "$ref": "header.json" },
+    "limitId": { "type": "integer" },
+    "direction": { "type": "string", "enum": ["ABOVE", "BELOW"] },
+    "limit": { "type": "number" },
+    "price": { "type": "number" },
+    "periodStart": { "type": "string", "format": "date-time" }
+  },
+  "additionalProperties": false
+}

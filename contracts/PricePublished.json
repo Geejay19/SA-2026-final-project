@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PricesPublished",
+  "type": "object",
+  "required": ["header", "prices"],
+  "properties": {
+    "header": { "$ref": "header.json" },
+    "prices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["price", "startDate", "endDate"],
+        "properties": {
+          "price": { "type": "number" },
+          "startDate": { "type": "string", "format": "date-time" },
+          "endDate": { "type": "string", "format": "date-time" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
