@@ -1,0 +1,17 @@
+### 1. Check that the prices arrived
+GET http://localhost:8082/prices/current
+
+### 2. Add a limit that is almost certainly crossed (triggers an alert)
+POST http://localhost:8082/limits
+Content-Type: application/json
+
+{
+  "direction": "BELOW",
+  "limit": 1000
+}
+
+### 3. List the limits (note the id)
+GET http://localhost:8082/limits
+
+### 4. Delete a limit (change 1 to the id from step 3)
+DELETE http://localhost:8082/limits/1
