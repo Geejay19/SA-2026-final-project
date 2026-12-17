@@ -156,13 +156,3 @@ With all three services running, run them in order:
 | `Port already in use` | An earlier copy is still running |
 | Database access denied | Wrong user, password or database name |
 | SQL syntax error near `limit` | A column is called `limit`; use `price_limit` |
-
-## Grading
-
-| Requirement | Points | Covered by |
-|---|---|---|
-| Architecture followed | 30 | Events only between applications, fan-out, data owned by one service |
-| At least two separate applications | 20 | Three applications |
-| Data storage not on own computer | 20 | MariaDB on the course server |
-| Asynchronous handling | 20 | Topics, durable subscriptions, scheduled jobs |
-| Outside service | 10 | porssisahko.net and Discord |
